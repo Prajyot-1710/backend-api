@@ -1,1 +1,1 @@
-print("Backend API Running")
+print("Database connected")
